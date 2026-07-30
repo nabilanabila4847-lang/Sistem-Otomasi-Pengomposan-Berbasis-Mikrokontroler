@@ -1,3 +1,22 @@
+## Author
+
+**Nabila**
+
+Fresh Graduate D3 Teknik Elektronika Industri.
+
+### Bidang yang Diminati
+
+- Industrial Automation
+- Electrical Engineering
+- Instrumentation
+- Maintenance Engineering
+- Embedded System
+- Industrial IoT
+
+### Contact
+
+- GitHub: [nabilanabila4847-lang](https://github.com/nabilanabila4847-lang)
+- LinkedIn: https://www.linkedin.com/in/nabila130/
 # Sistem Otomasi Pengomposan Berbasis Mikrokontroler
 
 Sistem otomasi pengomposan yang dirancang untuk melakukan monitoring kondisi kompos dan mengendalikan beberapa aktuator secara otomatis menggunakan Arduino Mega.
